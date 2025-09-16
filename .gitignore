@@ -1,0 +1,17 @@
+# Arquivos temporários
+*.log
+*.tmp
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.iml
+
+# Arquivos Python temporários (se algum script auxiliar for criado)
+__pycache__/
+*.pyc
